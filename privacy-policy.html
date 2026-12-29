@@ -157,8 +157,8 @@
 <div class="box">
   <p>
     W skrócie: do grania nie potrzebujesz konta i nie pytamy o numer telefonu. Zapis gry
-    zostaje na Twoim urządzeniu. Gdy odblokujesz walki z innymi graczami, Gra zakłada na
-    naszym serwerze anonimowe konto z nazwą obozu. Jeśli sam połączysz konto Google,
+    jest na Twoim urządzeniu. Gdy odblokujesz walki z innymi graczami, Gra zakłada na
+    naszym serwerze anonimowe konto z nazwą obozu i przechowuje tam kopię zapisu gry. Jeśli sam połączysz konto Google,
     serwer dostaje też dane tego konta, w tym adres e-mail. Dane techniczne zbierają
     ponadto narzędzia do reklam, statystyk i raportów błędów. Szczegóły poniżej.
   </p>
@@ -200,8 +200,8 @@
 <p>
   Postęp w Grze (stan obozu, ocalali, ekwipunek, nazwa obozu, ustawienia), liczba
   posiadanych biletów oraz klucz sesji konta do walk z graczami zapisywane są w pamięci
-  aplikacji na Twoim urządzeniu. Pełny zapis gry nie jest wysyłany na serwer. Wybrane
-  informacje z niego trafiają na serwer w sytuacjach opisanych w punkcie 4.
+  aplikacji na Twoim urządzeniu. Gdy masz konto na naszym
+  serwerze, trafia tam także kopia zapisu gry (punkt 4).
 </p>
 <p>
   Opcja „Nowa gra” usuwa zapis rozgrywki, ale nie usuwa zakupów ani danych na serwerze.
@@ -228,9 +228,18 @@
   obrony, wyniki walk z Tobą i miejsce w rankingu. Nie używaj w nazwie obozu swojego
   imienia, nazwiska ani innych prywatnych danych. W trakcie rozgrywki nie można jej zmienić.
 </p>
+<p><strong>Kopia zapisu gry</strong></p>
+<p>
+  Gdy konto na serwerze już istnieje, Gra podczas rozgrywki co kilka minut wysyła na nasz
+  serwer kopię zapisu: stan obozu, imiona i statystyki postaci, ekwipunek, kronikę i nazwę
+  obozu, liczbę posiadanych biletów, czas zapisu oraz losowy numer instalacji Gry. Służy to
+  do odzyskania obozu na nowym telefonie, po odinstalowaniu Gry lub po awarii. Kopii nie
+  widzą inni gracze. Możemy do niej zajrzeć, gdy zgłosisz problem z zapisem.
+</p>
 <p><strong>Połączenie z kontem Google (dobrowolne)</strong></p>
 <p>
-  Konto Google jest potrzebne tylko do liczenia punktów w rankingu. Jeśli je połączysz,
+  Konto Google służy do liczenia punktów w rankingu i do odzyskania kopii zapisu na innym
+  telefonie. Jeśli je połączysz,
   Google przekazuje nam token logowania, a serwer zapisuje identyfikator konta Google,
   adres e-mail oraz — jeśli Google je przekaże — nazwę profilu i adres zdjęcia. Tych
   danych nie widzą inni gracze i nie używamy ich do wysyłania reklam.
@@ -256,7 +265,7 @@
     <tr>
       <td><strong>Supabase</strong><br>(Supabase, Inc.)</td>
       <td>Serwer kont, walk z graczami i rankingu. Przetwarza dane w naszym imieniu.</td>
-      <td>Dane opisane wyżej: konto do walk, dane konta Google (jeśli je połączysz),
+      <td>Dane opisane wyżej: konto do walk, kopia zapisu gry, dane konta Google (jeśli je połączysz),
           adres IP.</td>
     </tr>
     <tr>
@@ -305,7 +314,7 @@
   <li><strong>Zgoda</strong> (art. 6 ust. 1 lit. a RODO) — reklamy spersonalizowane oraz
       powiadomienia systemowe (zgoda udzielana w oknie systemu Android). Zgodę można wycofać w każdej chwili (patrz punkt 7).</li>
   <li><strong>Wykonanie umowy</strong> (art. 6 ust. 1 lit. b RODO) — konto do walk z
-      graczami, ranking, połączenie konta Google i dostarczenie zakupów.</li>
+      graczami, ranking, kopia zapisu gry, połączenie konta Google i dostarczenie zakupów.</li>
   <li><strong>Prawnie uzasadniony interes</strong> (art. 6 ust. 1 lit. f RODO) — raporty
       awarii i podstawowa analityka, bez których nie da się utrzymać i naprawiać Gry,
       a także ochrona przed oszustwami i obraźliwymi nazwami oraz odpowiadanie na
@@ -315,6 +324,8 @@
 <h3>6. Jak długo dane są przechowywane</h3>
 <ul>
   <li>zapis gry — na Twoim urządzeniu, do odinstalowania Gry lub rozpoczęcia nowej gry,</li>
+  <li>kopie zapisu na serwerze — z 3 ostatnich dni gry dla każdego z 3 ostatnich obozów;
+      starsze usuwamy automatycznie, a wszystkie razem z kontem,</li>
   <li>konto do walk, dane konta Google i historia ataków — do czasu usunięcia konta
       (w Grze lub na Twoją prośbę) albo zamknięcia usługi,</li>
   <li>dane reklamowe, analityczne i raporty awarii — zgodnie z okresami retencji
@@ -350,7 +361,7 @@
   <strong>E-mailem</strong> (np. gdy nie masz już Gry): napisz na adres
   konstanta.elektroinst@gmail.com z tematem „Usunięcie konta Last Outpost”. Podaj nazwę obozu, a jeśli połączyłeś konto Google, napisz z tego samego
   adresu e-mail. Możemy poprosić o dodatkową informację, żeby nie usunąć konta innej
-  osoby. Usuniemy konto, nazwę obozu, dane konta Google, historię ataków i punkty
+  osoby. Usuniemy konto, nazwę obozu, kopie zapisu, dane konta Google, historię ataków i punkty
   rankingu bez zbędnej zwłoki, najpóźniej w ciągu miesiąca od otrzymania prośby. Jeśli
   poprosisz e-mailem, a dalej będziesz grać z dostępem do internetu, Gra może założyć nowe
   konto.
@@ -412,8 +423,9 @@
 <div class="box">
   <p>
     In short: you do not need an account to play and we never ask for your phone number.
-    Your save file stays on your device. Once you unlock battles against other players,
-    the Game creates an anonymous account with your camp name on our server. If you choose
+    Your save file is on your device. Once you unlock battles against other players,
+    the Game creates an anonymous account with your camp name on our server and keeps a
+    backup of your save there. If you choose
     to connect a Google account, the server also receives data from that account,
     including your e-mail address. Tools for ads, analytics and crash reports also collect
     technical data. Details below.
@@ -455,8 +467,8 @@
 <p>
   Your progress (camp state, survivors, inventory, camp name, settings), the number of
   tickets you own and the session key of your player-battle account are stored in the
-  app's storage on your device. The full save file is never uploaded. Selected information
-  from it is sent to the server in the cases described in section 4.
+  app's storage on your device. If you have an account on our
+  server, a backup of the save file is stored there too (section 4).
 </p>
 <p>
   Starting a new game deletes your saved playthrough, but not your purchases or any data
@@ -486,9 +498,19 @@
   real name or other private information as your camp name. It cannot be changed
   during a playthrough.
 </p>
+<p><strong>Save backup</strong></p>
+<p>
+  Once an account on the server exists, the Game uploads a backup of your save to our server
+  every few minutes while you play: camp state, character names and statistics, inventory,
+  camp log and camp name, the number of tickets you own, the time of the save and a random
+  installation number. It is used to restore your camp on a new phone, after uninstalling the
+  Game or after a failure. Other players cannot see it. We may look at it when you report a
+  problem with your save.
+</p>
 <p><strong>Connecting a Google account (optional)</strong></p>
 <p>
-  A Google account is needed only for your points to count in the ranking. If you connect
+  A Google account is used for your points to count in the ranking and to restore a save
+  backup on another phone. If you connect
   one, Google sends us a sign-in token and the server stores your Google account
   identifier, e-mail address and — if Google provides them — profile name and picture
   address. Other players cannot see this data and we do not use it to send advertising.
@@ -515,7 +537,7 @@
       <td><strong>Supabase</strong><br>(Supabase, Inc.)</td>
       <td>Server for accounts, player battles and the ranking. Processes data on our
           behalf.</td>
-      <td>The data described above: player-battle account, Google account data (if
+      <td>The data described above: player-battle account, save backup, Google account data (if
           connected), IP address.</td>
     </tr>
     <tr>
@@ -563,7 +585,7 @@
   <li><strong>Consent</strong> (Art. 6(1)(a) GDPR) — personalised advertising and system
       notifications (permission granted in the Android system dialog). Consent can be withdrawn at any time (see section 7).</li>
   <li><strong>Performance of a contract</strong> (Art. 6(1)(b) GDPR) — the player-battle
-      account, ranking, Google account connection and delivery of purchases.</li>
+      account, ranking, save backup, Google account connection and delivery of purchases.</li>
   <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR) — crash reporting and
       basic analytics, without which the Game cannot be maintained and fixed, as well as
       protection against cheating and offensive names, and answering reports.</li>
@@ -572,6 +594,8 @@
 <h3>6. Retention periods</h3>
 <ul>
   <li>save file — on your device, until you uninstall the Game or start a new game,</li>
+  <li>save backups on the server — from the last 3 days of play for each of the last 3 camps;
+      older ones are deleted automatically, and all of them together with the account,</li>
   <li>player-battle account, Google account data and attack history — until the account is
       deleted (in the Game or at your request) or the service is shut down,</li>
   <li>advertising, analytics and crash data — per the retention periods of the providers
@@ -606,7 +630,7 @@
   konstanta.elektroinst@gmail.com with the subject “Delete Last Outpost account”.
   Include your camp name and, if you connected a Google account, write from that e-mail
   address. We may ask for additional information so that we do not delete another person's
-  account. We will delete the account, camp name, Google account data, attack history and
+  account. We will delete the account, camp name, save backups, Google account data, attack history and
   ranking points without undue delay, at the latest within one month of receiving your
   request. If you ask by e-mail and keep playing online, the Game may create a new account.
 </p>
